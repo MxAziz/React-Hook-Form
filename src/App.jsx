@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 import { useForm } from "react-hook-form"
 import './App.css'
 
@@ -13,7 +14,7 @@ function App() {
     <form onSubmit={handleSubmit(onSubmit)} action="">
       <div>
         <label htmlFor="">First Name: </label>
-        <input {...register('firstName', {required: true, minLength: 3,})} type="text" />
+        <input {...register('firstName', {required: true, minLength: 3, })} type="text" />
       </div>
       <br />
       <div>
